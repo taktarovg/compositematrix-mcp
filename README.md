@@ -1,7 +1,8 @@
 # CompositeMatrix™ Model Context Protocol (MCP) Server
 
 [![Smithery Compatible](https://img.shields.io/badge/Smithery-Verified-blue)](https://smithery.ai)
-[![Glama Compatible](https://img.shields.io/badge/Glama-Compatible-green)](https://glama.ai/mcp/servers)
+[![Glama Compatible](https://glama.ai/mcp/servers/taktarovg/compositematrix-mcp/badges/score.svg)](https://glama.ai/mcp/servers/taktarovg/compositematrix-mcp)
+[![NPM Version](https://img.shields.io/npm/v/compositematrix-mcp)](https://www.npmjs.com/package/compositematrix-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Official Model Context Protocol (MCP) server for **[CompositeMatrix™](https://compositematrix.com)** — The North American B2B Composite Materials Intelligence Platform, Normalized ASTM Engineering Registry (200+ SKUs across 9 Industrial Categories), Stoichiometric Cure Engine, and Autonomous B2B Procurement Desk.
