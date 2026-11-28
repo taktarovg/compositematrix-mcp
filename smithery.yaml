@@ -1,0 +1,15 @@
+# Smithery MCP Server Manifest
+# https://smithery.ai
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      COMPOSITEMATRIX_API_URL:
+        type: string
+        default: "https://compositematrix.com/api/mcp"
+        description: "CompositeMatrix production MCP Gateway endpoint"
+  commandFunction:
+    - npx
+    - -y
+    - compositematrix-mcp

@@ -1,0 +1,44 @@
+{
+  "name": "compositematrix-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server for CompositeMatrix™ — North American ASTM Composite Materials Intelligence, Drop-In Equivalency & B2B RFQ Hub",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "ai-agent",
+    "composites",
+    "astm",
+    "materials-science",
+    "marine-engineering",
+    "aerospace",
+    "rfq"
+  ],
+  "author": "AvailAgent LLC & CompositeMatrix Engineering Desk",
+  "license": "MIT",
+  "homepage": "https://compositematrix.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/taktarovg/compositematrix-mcp.git"
+  },
+  "main": "dist/index.js",
+  "bin": {
+    "compositematrix-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepare": "tsc"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "typescript": "^5.6.3"
+  }
+}
